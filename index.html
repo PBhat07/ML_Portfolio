@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Poorvita Mahabaleshwar - Computer Vision Portfolio</title>
+    <title>Poorvita Mahabaleshwar - Applied AI &amp; Multimodal Portfolio</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts - Inter -->
@@ -49,10 +49,28 @@
         <!-- Projects Section -->
         <section id="projects" class="container mx-auto py-16 px-6">
             <h2 class="text-4xl font-bold text-center text-indigo-800 mb-12">My Projects</h2>
+            <h3 class="text-3xl font-bold text-indigo-800 mb-8">Star Projects</h3>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                <!-- Project Card: DocuPilot — Evidence-Grounded Documentation Assistant -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
+                    <img src="images/Audio_TD_image.gif" alt="Audio_TD" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Audio_TD – Speech Transcription, Enhancement &amp; Diarisation</h3>
+                        <p class="text-gray-600 mb-4">Built a speech-processing pipeline combining Demucs and DeepFilterNet for task-specific audio enhancement, WhisperX for transcription and word-level alignment, and pyannote.audio for speaker diarisation. Exposed processing through a FastAPI API and Docker-based GPU workflow, with persistent model caching and stage-wise GPU-memory profiling. Produces speaker-attributed transcripts with timestamps and confidence information.</p>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full">Demucs</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full">DeepFilterNet</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">WhisperX</span>
+                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full">pyannote.audio</span>
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full">FastAPI</span>
+                            <span class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Docker / CUDA</span>
+                        </div>
+                        <a href="https://github.com/PBhat07/Audio_TD" target="_blank" class="mt-4 inline-block text-indigo-600 hover:text-indigo-800 font-semibold transition duration-300">
+                            <i class="fab fa-github mr-2"></i>View on GitHub &rarr;
+                        </a>
+                    </div>
+                </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
                     <div class="w-full h-48 bg-gradient-to-br from-indigo-100 via-purple-100 to-blue-100 flex items-center justify-center">
                         <div class="text-center px-6">
                             <i class="fas fa-book-open text-5xl text-indigo-600 mb-3"></i>
@@ -87,9 +105,7 @@
                     </div>
                 </div>
 
-
-                                <!-- NEW PROJECT CARD: 3D Facial Avatars with Depth & Generative Priors -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
+<div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
                     <img src="images/avatar_depth_sds.png" alt="3D Facial Avatars with Depth & Generative Priors" class="w-full h-48 object-cover">
                     <div class="p-6">
                         <h3 class="text-2xl font-semibold text-indigo-700 mb-3">
@@ -114,8 +130,24 @@
                     </div>
                 </div>
 
-
-                <!-- Project Card 1: 3D GS Reimplementation and Experimentation -->
+<div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
+                    <img src="images/Face_mesh.png" alt="Audio-Driven Face Animation" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Audio-Driven Face Animation (Thesis Research)</h3>
+                        <p class="text-gray-600 mb-4">Developed a novel pipeline using a Wave2Vec-inspired neural network to synthesize 3D facial mesh animations from speech audio, optimized for real-time media generation using PyTorch and generative AI techniques.</p>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Facial Animation</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full">Generative AI</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">PyTorch</span>
+                        </div>
+                        <a href="https://github.com/PBhat07/Audio2Mesh.git" target="_blank" class="mt-4 inline-block text-indigo-600 hover:text-indigo-800 font-semibold transition duration-300">
+                            <i class="fab fa-github mr-2"></i>View on GitHub &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <h3 class="text-3xl font-bold text-indigo-800 mt-16 mb-8">Other Projects</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
                     <!-- Correct way to embed a video for GIF-like behavior -->
                     <video class="w-full h-48 object-cover" autoplay loop muted playsinline>
@@ -136,8 +168,7 @@
                     </div>
                 </div>
 
-                <!-- Project Card 2: AI Segmentation Arena -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
+<div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
                     <img src="images/AI_SEG_ARENA.png" alt="AI Segmentation Arena" class="w-full h-48 object-cover">
                     <div class="p-6">
                         <h3 class="text-2xl font-semibold text-indigo-700 mb-3">AI Segmentation Arena: YOLOv8, SAM & LLM Integration</h3>
@@ -153,25 +184,7 @@
                     </div>
                 </div>
 
-                <!-- Project Card 3: Audio-Driven Face Animation Thesis Research -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
-                    <img src="images/Face_mesh.png" alt="Audio-Driven Face Animation" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Audio-Driven Face Animation (Thesis Research)</h3>
-                        <p class="text-gray-600 mb-4">Developed a novel pipeline using a Wave2Vec-inspired neural network to synthesize 3D facial mesh animations from speech audio, optimized for real-time media generation using PyTorch and generative AI techniques.</p>
-                        <div class="flex flex-wrap gap-2 text-sm">
-                            <span class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full">Facial Animation</span>
-                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full">Generative AI</span>
-                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">PyTorch</span>
-                        </div>
-                        <a href="https://github.com/PBhat07/Audio2Mesh.git" target="_blank" class="mt-4 inline-block text-indigo-600 hover:text-indigo-800 font-semibold transition duration-300">
-                            <i class="fab fa-github mr-2"></i>View on GitHub &rarr;
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project Card 4: Action Recognition Model -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
+<div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
                     <img src="images/vis4_new_video.png" alt="Action Recognition Model" class="w-full h-48 object-cover">
                     <div class="p-6">
                         <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Action Recognition using TimeSformer</h3>
@@ -186,9 +199,8 @@
                         </a>
                     </div>
                 </div>
-                
-                <!-- NEW PROJECT CARD 5: Financial Copilot – AI-driven Financial Assistant -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
                     <img src="images/fin_copilot_gif.gif" alt="Financial Copilot" class="w-full h-48 object-cover">
                     <div class="p-6">
                         <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Financial Copilot – AI-driven Financial Assistant</h3>
@@ -204,29 +216,9 @@
                             <i class="fab fa-github mr-2"></i>View on GitHub &rarr;
                         </a>
                     </div>
-                </div
-
-                <!-- NEW PROJECT CARD 6: Audio_TD – Transcription with Diarization and Confidence Scoring -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden project-card">
-                    <img src="images/Audio_TD_image.gif" alt="Audio_TD" class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Audio_TD – Transcription with Diarization and Confidence Scoring</h3>
-                        <p class="text-gray-600 mb-4">This project delivers a production-ready audio processing pipeline that converts raw recordings into accurate, speaker-aware transcripts. It integrates WhisperX for speech transcription with pyannote.audio for speaker diarization, enhanced by denoising, resampling, and word-level confidence scoring for improved reliability. The system is fully Dockerized and GPU-accelerated with CUDA, enabling fast and reproducible inference for real-world media workflows.</p>
-                        <div class="flex flex-wrap gap-2 text-sm">
-                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full">WhisperX</span>
-                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full">Pyannote.audio</span>
-                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">torchaudio</span>
-                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full">huggingface</span>
-                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full">pydub</span>
-                        </div>
-                        <a href="https://github.com/PBhat07/Audio_TD" target="_blank" class="mt-4 inline-block text-indigo-600 hover:text-indigo-800 font-semibold transition duration-300">
-                            <i class="fab fa-github mr-2"></i>View on GitHub &rarr;
-                        </a>
-                    </div>
-                </div    
+            </div>
             </div>
         </section>
-
         <!-- Skills Section -->
         <section id="skills" class="container mx-auto py-16 px-6 bg-white rounded-xl shadow-lg">
             <h2 class="text-4xl font-bold text-center text-indigo-800 mb-12">My Skills</h2>
